@@ -8,7 +8,10 @@
 
 ## English
 
-Exílio compares your character with a build you want to reach and shows **what to change first**. Every suggestion is a full simulation of your character with the Path of Building engine, running inside the app.
+Exílio compares your character with a build you want to reach and shows **what to change first**. Every suggestion is a full simulation of your character with the engine of **[Path of Building](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)**, running inside the app.
+
+> [!WARNING]
+> **Early version.** Exílio has been tested with only a few builds, not with every class, skill and item in the game. You may run into bugs or wrong numbers, so check in Path of Building or in game before spending a lot of currency. If something looks off, [open an issue](https://github.com/beardox/exilio/issues) with the link of your build and what you expected to see.
 
 ### What it does
 
@@ -30,8 +33,27 @@ Exílio compares your character with a build you want to reach and shows **what 
 ### Getting started
 
 1. Download [Exilio.exe](https://github.com/beardox/exilio/releases/latest/download/Exilio.exe) and open it.
-2. In **Builds**, paste the poe.ninja link or the Path of Building code of your character and of the build you want to reach.
+2. Import your character and the build you want to reach, as explained [below](#importing-a-build).
 3. In **Live**, turn on the overlay. In game, use Windowed Fullscreen.
+
+### Importing a build
+
+Everything starts in the **Builds** screen, which has two sides: **Your character** is where you are, and **Target build** is where you want to get to, such as the character of a player you follow or the build of a guide.
+
+![Builds screen](img/builds-en.png)
+
+On each side, paste one of these and choose **Import**:
+
+| What to paste | Where to get it |
+|---|---|
+| **poe.ninja link** (easiest) | Open the character's page on [poe.ninja](https://poe.ninja/poe2/builds) and copy the address. To use your own, your characters must be public in your Path of Exile account and appear on poe.ninja. |
+| **Path of Building code** | In Path of Building, open *Import/Export Build*, generate the code and copy it. |
+| **Shared build link** | Links from pobb.in, maxroll.gg/poe2/pob and poe2db.tw. |
+| **`.build` file** | Choose **Open file**. The game's own files bring only the tree and gems, without items. |
+
+With both sides filled, **Overview** shows what to change first. Changed your gear? Import your character again so the numbers follow.
+
+**No character yet?** Import only the target build and enter your level: the app puts together a guide to get there from scratch.
 
 The app speaks English and Portuguese, and reads items copied from the game in both languages. Change it in **Options**.
 
@@ -40,6 +62,12 @@ The app speaks English and Portuguese, and reads items copied from the game in b
 **Windows says it does not know the app?** The file is not digitally signed, so SmartScreen may show a warning. Choose *More info* and then *Run anyway* only if you downloaded it from this page. You can check the file with the SHA-256 published in each release.
 
 **WebView2.** It comes with Windows 11 and most Windows 10 computers. If it is missing, the app offers to install it from Microsoft.
+
+### Built on Path of Building
+
+Exílio exists thanks to **[Path of Building for Path of Exile 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)**, the free, open-source build planner made by the Path of Building Community. Its engine runs inside the app and calculates the damage, life and resistances behind every suggestion. You do not need to install it to use Exílio.
+
+To plan a build in detail, or to check a number you see here, use Path of Building itself. Exílio is an independent project, not affiliated with or endorsed by the Path of Building Community. Errors in the suggestions are ours: please report them here, not to them.
 
 ### What it does not do
 
@@ -59,7 +87,10 @@ Found a problem or have an idea? [Open an issue](https://github.com/beardox/exil
 
 ## Português
 
-O Exílio compara o seu personagem com a build que você quer alcançar e mostra **o que trocar primeiro**. Cada sugestão é uma simulação completa do seu personagem com o motor do Path of Building, que roda dentro do app.
+O Exílio compara o seu personagem com a build que você quer alcançar e mostra **o que trocar primeiro**. Cada sugestão é uma simulação completa do seu personagem com o motor do **[Path of Building](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)**, que roda dentro do app.
+
+> [!WARNING]
+> **Versão inicial.** O Exílio foi testado com poucas builds, não com todas as classes, skills e itens do jogo. Podem aparecer bugs ou números errados, então confira no Path of Building ou no jogo antes de gastar muita moeda. Se algo parecer estranho, [abra uma issue](https://github.com/beardox/exilio/issues) com o link da sua build e o que você esperava ver.
 
 ![Visão geral](img/overview-pt.png)
 
@@ -83,8 +114,27 @@ O Exílio compara o seu personagem com a build que você quer alcançar e mostra
 ### Como começar
 
 1. Baixe o [Exilio.exe](https://github.com/beardox/exilio/releases/latest/download/Exilio.exe) e abra.
-2. Em **Builds**, cole o link do poe.ninja ou o código do Path of Building do seu personagem e da build que você quer alcançar.
+2. Importe o seu personagem e a build que você quer alcançar, como explicado [abaixo](#importar-uma-build).
 3. Em **Ao vivo**, ligue o overlay. No jogo, use Windowed Fullscreen.
+
+### Importar uma build
+
+Tudo começa na tela **Builds**, que tem dois lados: **Seu personagem** é onde você está, e **Build alvo** é aonde você quer chegar, como o personagem de um jogador que você acompanha ou a build de um guia.
+
+![Tela Builds](img/builds-pt.png)
+
+Em cada lado, cole uma destas opções e escolha **Importar**:
+
+| O que colar | Onde conseguir |
+|---|---|
+| **Link do poe.ninja** (mais fácil) | Abra a página do personagem no [poe.ninja](https://poe.ninja/poe2/builds) e copie o endereço. Para usar o seu, os seus personagens precisam estar públicos na conta do Path of Exile e aparecer no poe.ninja. |
+| **Código do Path of Building** | No Path of Building, abra *Import/Export Build*, gere o código e copie. |
+| **Link de build compartilhada** | Links do pobb.in, maxroll.gg/poe2/pob e poe2db.tw. |
+| **Arquivo `.build`** | Escolha **Abrir arquivo**. Os arquivos do próprio jogo trazem só árvore e gemas, sem itens. |
+
+Com os dois lados preenchidos, a **Visão geral** mostra o que trocar primeiro. Mudou de equipamento? Importe o seu personagem de novo para os números acompanharem.
+
+**Ainda não tem personagem?** Importe só a build alvo e informe o seu nível: o app monta um guia para chegar lá do zero.
 
 O app está em português e inglês, e lê itens copiados do jogo nos dois idiomas. Mude em **Opções**.
 
@@ -93,6 +143,12 @@ O app está em português e inglês, e lê itens copiados do jogo nos dois idiom
 **O Windows disse que não conhece o app?** O arquivo não tem assinatura digital, então o SmartScreen pode mostrar um aviso. Escolha *Mais informações* e *Executar assim mesmo* só se você baixou desta página. Dá para conferir o arquivo com o SHA-256 publicado em cada versão.
 
 **WebView2.** Já vem no Windows 11 e na maioria dos Windows 10. Se faltar, o app oferece a instalação oficial da Microsoft.
+
+### Feito com o Path of Building
+
+O Exílio existe graças ao **[Path of Building para Path of Exile 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)**, o planejador de builds gratuito e de código aberto da Path of Building Community. O motor dele roda dentro do app e calcula o dano, a vida e as resistências por trás de cada sugestão. Você não precisa instalá-lo para usar o Exílio.
+
+Para planejar uma build em detalhe, ou conferir um número que viu aqui, use o próprio Path of Building. O Exílio é um projeto independente, sem vínculo com a Path of Building Community nem aprovação dela. Erros nas sugestões são nossos: avise aqui, não a eles.
 
 ### O que ele não faz
 
