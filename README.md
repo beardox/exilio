@@ -19,7 +19,7 @@ Exílio compares your character with a build you want to reach and shows **what 
 - **Price check with Ctrl+D.** Hover an item in game and see the cheapest similar listings. The mods that matter come ticked, and you adjust them on the spot.
 - **Is it an upgrade? Ctrl+S.** A small window on top of the game says whether the item is better or worse for your build.
 - **Crafting, step by step. Ctrl+G.** Press it on the item you are crafting, and again after each orb: what to use, in which order, the chance of the next orb and when to stop.
-- **Waystones and Desecration.** Which mods are dangerous for you, and which option to take at the Well of Souls.
+- **Waystones and Desecration. Ctrl+W.** Which mods are dangerous for you, and which option to take at the Well of Souls.
 - **Shortcuts are yours.** Change or turn off each one in Options. Repeat the shortcut on the same item, or press Esc, to close the window.
 - **Budget planner.** Say how much you have and get the best set that fits without breaking resistances or requirements.
 - **Passive tree, jewels, minions, loot filter and map journal.**
@@ -100,7 +100,7 @@ O Exílio compara o seu personagem com a build que você quer alcançar e mostra
 - **Preço com Ctrl+D.** Passe o mouse sobre um item no jogo e veja os anúncios parecidos mais baratos. Os mods que importam já vêm marcados, e você ajusta ali mesmo.
 - **Vale a pena trocar? Ctrl+S.** Uma janelinha por cima do jogo diz se o item melhora ou piora a sua build.
 - **Crafting passo a passo. Ctrl+G.** Aperte na peça que está craftando, e de novo depois de cada orb: o que usar, em que ordem, a chance do próximo orb e a hora de parar.
-- **Waystones e Desecration.** Quais mods são perigosos para você e qual opção pegar no Well of Souls.
+- **Waystones e Desecration. Ctrl+W.** Quais mods são perigosos para você e qual opção pegar no Well of Souls.
 - **Os atalhos são seus.** Troque ou desligue cada um em Opções. Repita o atalho no mesmo item, ou aperte Esc, para fechar a janelinha.
 - **Planejador por orçamento.** Diga quanto você tem e receba o melhor conjunto que cabe nele, sem quebrar resistência ou requisito.
 - **Árvore de passivas, joias, minions, filtro de loot e diário de mapas.**
