@@ -14,9 +14,10 @@ Exílio compares your character with a build you want to reach and shows **what 
 
 - **Upgrade order.** Slot by slot, the gain in damage, effective life, Spirit and resistances, with today's prices.
 - **Price check with Ctrl+D.** Hover an item in game and see the cheapest similar listings. The mods that matter come ticked, and you adjust them on the spot.
-- **Is it an upgrade? Ctrl+C.** A small window on top of the game says whether the item is better or worse for your build.
-- **Crafting, step by step.** What to use, in which order, the chance of the next orb and when to stop.
+- **Is it an upgrade? Ctrl+S.** A small window on top of the game says whether the item is better or worse for your build.
+- **Crafting, step by step. Ctrl+G.** Press it on the item you are crafting, and again after each orb: what to use, in which order, the chance of the next orb and when to stop.
 - **Waystones and Desecration.** Which mods are dangerous for you, and which option to take at the Well of Souls.
+- **Shortcuts are yours.** Change or turn off each one in Options.
 - **Budget planner.** Say how much you have and get the best set that fits without breaking resistances or requirements.
 - **Passive tree, jewels, minions, loot filter and map journal.**
 
@@ -34,13 +35,15 @@ Exílio compares your character with a build you want to reach and shows **what 
 
 The app speaks English and Portuguese, and reads items copied from the game in both languages. Change it in **Options**.
 
+**Updates.** When a new version is out, an **Update** button appears next to the app name. One click downloads it, checks the file and reopens the app. Version 1.7.0 does not have this button yet, so download the new one from this page.
+
 **Windows says it does not know the app?** The file is not digitally signed, so SmartScreen may show a warning. Choose *More info* and then *Run anyway* only if you downloaded it from this page. You can check the file with the SHA-256 published in each release.
 
 **WebView2.** It comes with Windows 11 and most Windows 10 computers. If it is missing, the app offers to install it from Microsoft.
 
 ### What it does not do
 
-It does not read the game's memory, change its files or play for you. The only key it sends is the item copy, once per Ctrl+D, which you can turn off. Your builds stay on your computer. It connects to poe.ninja (prices and builds), to the trade site when you ask for a price, and downloads item pictures.
+It does not read the game's memory, change its files or play for you. The only key it sends is the item copy, once per shortcut, and you can turn them off. Your builds stay on your computer. It connects to poe.ninja (prices and builds), to the trade site when you ask for a price, to GitHub to check for updates, and downloads item pictures.
 
 Grinding Gear Games does not officially approve third-party tools, so no tool can promise zero risk.
 
@@ -64,9 +67,10 @@ O Exílio compara o seu personagem com a build que você quer alcançar e mostra
 
 - **Ordem de evolução.** Peça por peça, o ganho em dano, vida efetiva, Spirit e resistências, com os preços de hoje.
 - **Preço com Ctrl+D.** Passe o mouse sobre um item no jogo e veja os anúncios parecidos mais baratos. Os mods que importam já vêm marcados, e você ajusta ali mesmo.
-- **Vale a pena trocar? Ctrl+C.** Uma janelinha por cima do jogo diz se o item melhora ou piora a sua build.
-- **Crafting passo a passo.** O que usar, em que ordem, a chance do próximo orb e a hora de parar.
+- **Vale a pena trocar? Ctrl+S.** Uma janelinha por cima do jogo diz se o item melhora ou piora a sua build.
+- **Crafting passo a passo. Ctrl+G.** Aperte na peça que está craftando, e de novo depois de cada orb: o que usar, em que ordem, a chance do próximo orb e a hora de parar.
 - **Waystones e Desecration.** Quais mods são perigosos para você e qual opção pegar no Well of Souls.
+- **Os atalhos são seus.** Troque ou desligue cada um em Opções.
 - **Planejador por orçamento.** Diga quanto você tem e receba o melhor conjunto que cabe nele, sem quebrar resistência ou requisito.
 - **Árvore de passivas, joias, minions, filtro de loot e diário de mapas.**
 
@@ -84,13 +88,15 @@ O Exílio compara o seu personagem com a build que você quer alcançar e mostra
 
 O app está em português e inglês, e lê itens copiados do jogo nos dois idiomas. Mude em **Opções**.
 
+**Atualizações.** Quando sai uma versão nova, aparece o botão **Atualizar** ao lado do nome do app. Um clique baixa, confere o arquivo e reabre o app. A versão 1.7.0 ainda não tem esse botão: baixe a nova por esta página.
+
 **O Windows disse que não conhece o app?** O arquivo não tem assinatura digital, então o SmartScreen pode mostrar um aviso. Escolha *Mais informações* e *Executar assim mesmo* só se você baixou desta página. Dá para conferir o arquivo com o SHA-256 publicado em cada versão.
 
 **WebView2.** Já vem no Windows 11 e na maioria dos Windows 10. Se faltar, o app oferece a instalação oficial da Microsoft.
 
 ### O que ele não faz
 
-Não lê a memória do jogo, não altera arquivos dele e não joga por você. A única tecla que ele envia é a cópia do item, uma vez a cada Ctrl+D, e isso pode ser desligado. As suas builds ficam no seu computador. Ele se conecta ao poe.ninja (preços e builds), ao site do trade quando você pede um preço, e baixa as imagens dos itens.
+Não lê a memória do jogo, não altera arquivos dele e não joga por você. A única tecla que ele envia é a cópia do item, uma vez a cada atalho, e você pode desligá-los. As suas builds ficam no seu computador. Ele se conecta ao poe.ninja (preços e builds), ao site do trade quando você pede um preço, ao GitHub para ver se há versão nova, e baixa as imagens dos itens.
 
 A Grinding Gear Games não aprova oficialmente ferramentas de terceiros, então nenhuma pode prometer risco zero.
 
