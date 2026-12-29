@@ -20,6 +20,7 @@ Exílio compares your character with a build you want to reach and shows **what 
 - **Is it an upgrade? Ctrl+S.** A small window on top of the game says whether the item is better or worse for your build.
 - **Crafting, step by step. Ctrl+G.** Press it on the item you are crafting, and again after each orb: what to use, in which order, the chance of the next orb and when to stop.
 - **Waystones and Desecration. Ctrl+W.** Which mods are dangerous for you, and which option to take at the Well of Souls.
+- **Quick or pinned.** The answer disappears when you move the mouse. Add Alt to any shortcut, such as Ctrl+Alt+D, and it stays until you close it.
 - **Shortcuts are yours.** Change or turn off each one in Options. Repeat the shortcut on the same item, or press Esc, to close the window.
 - **Gems.** Which supports work, which to swap, what you gain and lose, and the price, with or without lineages.
 - **Budget planner.** Say how much you have and get the best set that fits without breaking resistances or requirements.
@@ -102,6 +103,7 @@ O Exílio compara o seu personagem com a build que você quer alcançar e mostra
 - **Vale a pena trocar? Ctrl+S.** Uma janelinha por cima do jogo diz se o item melhora ou piora a sua build.
 - **Crafting passo a passo. Ctrl+G.** Aperte na peça que está craftando, e de novo depois de cada orb: o que usar, em que ordem, a chance do próximo orb e a hora de parar.
 - **Waystones e Desecration. Ctrl+W.** Quais mods são perigosos para você e qual opção pegar no Well of Souls.
+- **Rápido ou fixo.** A resposta some quando você mexe o mouse. Junte Alt a qualquer atalho, como Ctrl+Alt+D, e ela fica até você fechar.
 - **Os atalhos são seus.** Troque ou desligue cada um em Opções. Repita o atalho no mesmo item, ou aperte Esc, para fechar a janelinha.
 - **Gemas.** Quais supports rendem, quais trocar, o que você ganha e perde e quanto custa, com ou sem linhagens.
 - **Planejador por orçamento.** Diga quanto você tem e receba o melhor conjunto que cabe nele, sem quebrar resistência ou requisito.
